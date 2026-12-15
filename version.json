@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "3.6.3",
+  "versionCode": 20,
+  "versionName": "3.6.6",
   "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "changelog": "أول ما تدخل الإعدادات البرنامج يدور على تحديث ويعرضه عليك تقبل أو ترفض، وكمان عند فتح البرنامج."
+  "changelog": "القائمة الجانبية بقت خفيفة، والتحديث بقى جوه البرنامج، وأكواد التفعيل بقت بمدة اشتراك وتاريخ انتهاء باين في الإعدادات."
 }
