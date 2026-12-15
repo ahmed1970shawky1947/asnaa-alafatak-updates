@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "3.6.2",
+  "versionCode": 17,
+  "versionName": "3.6.3",
   "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "changelog": "تصغير مربعات صور الحيوانات على الواجهة وتثبيت الصورة في النص، عشان ما تتحركش يمين وشمال."
+  "changelog": "أول ما تدخل الإعدادات البرنامج يدور على تحديث ويعرضه عليك تقبل أو ترفض، وكمان عند فتح البرنامج."
 }
