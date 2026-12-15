@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "3.6.6",
+  "versionCode": 21,
+  "versionName": "3.6.7",
   "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "changelog": "القائمة الجانبية بقت خفيفة، والتحديث بقى جوه البرنامج، وأكواد التفعيل بقت بمدة اشتراك وتاريخ انتهاء باين في الإعدادات."
+  "changelog": "شاشة القفل: اللوجو بقى يظهر في المربع اللي فوق، وشلنا زر «افتح بالبصمة» واكتفينا بأيقونة البصمة جنب الرقم السري."
 }
