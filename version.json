@@ -1,9 +1,9 @@
 {
   "app": "asnaa-alafatak",
-  "versionCode": 28,
-  "versionName": "3.7.5",
+  "versionCode": 29,
+  "versionName": "3.7.6",
   "apkFile": "asnaa-alafatak.apk",
   "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "apkSha256": "e184421b21c6d3fa11b76c0c4df8f7a610fec6d834e858e24512e6d255c7377a",
-  "changelog": "اللوجو الخشبي الجديد بقى أيقونة البرنامج الأساسية عند العميل في أندرويد وويندوز."
+  "apkSha256": "0855da2d058f8a0a63feaf88a4e0f52083f412d73a59eb21e424cd9fdf6a7883",
+  "changelog": "لوجو رقم 10 الخشبي بقى أيقونة البرنامج الأساسية عند العميل في أندرويد وويندوز، واترقّمت أسماء الأشكال الجاهزة من 1 ل10."
 }
