@@ -1,9 +1,9 @@
 {
   "app": "asnaa-alafatak",
-  "versionCode": 27,
-  "versionName": "3.7.4",
+  "versionCode": 28,
+  "versionName": "3.7.5",
   "apkFile": "asnaa-alafatak.apk",
   "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "apkSha256": "d7796892afbceb4995910125f5d4ce7c53469470240b5f4fc7b2703e4c7fcc85",
-  "changelog": "أيقونات جديدة من صور صاحب البرنامج كأشكال جاهزة تغيّر أيقونة البرنامج الأصلي نفسه، وشيل الأشكال المفردة القديمة."
+  "apkSha256": "e184421b21c6d3fa11b76c0c4df8f7a610fec6d834e858e24512e6d255c7377a",
+  "changelog": "اللوجو الخشبي الجديد بقى أيقونة البرنامج الأساسية عند العميل في أندرويد وويندوز."
 }
