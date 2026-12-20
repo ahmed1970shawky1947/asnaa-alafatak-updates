@@ -1,9 +1,9 @@
 {
   "app": "asnaa-alafatak",
-  "versionCode": 29,
-  "versionName": "3.7.6",
+  "versionCode": 30,
+  "versionName": "3.7.7",
   "apkFile": "asnaa-alafatak.apk",
   "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "apkSha256": "0855da2d058f8a0a63feaf88a4e0f52083f412d73a59eb21e424cd9fdf6a7883",
-  "changelog": "لوجو رقم 10 الخشبي بقى أيقونة البرنامج الأساسية عند العميل في أندرويد وويندوز، واترقّمت أسماء الأشكال الجاهزة من 1 ل10."
+  "apkSha256": "2c49ae086c877a9228ff305a7d7788da84d1bb4810b5fb1eb28a234bf8711c86",
+  "changelog": "إصلاح تحديث أسعار الخامات: النخالة وباقي الخامات بتتجاب من النت زي البرنامج القديم (dwajntoday وfilcatalog)، وأي سعر يتحرك أكتر من ٥٪ بيروح للمراجعة قبل التطبيق."
 }
