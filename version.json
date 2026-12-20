@@ -1,6 +1,9 @@
 {
-  "versionCode": 22,
-  "versionName": "3.6.8",
+  "app": "asnaa-alafatak",
+  "versionCode": 23,
+  "versionName": "3.7.0",
+  "apkFile": "asnaa-alafatak.apk",
   "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "changelog": "تحديث السعر الافتراضي لكسب فول الصويا 44% إلى 25,800 جنيه/طن (25.8 جنيه/كيلو) بعد موافقة صاحب البرنامج. الأسعار اليدوية المحفوظة عند المستخدم لا تتغير."
+  "apkSha256": "ee90f72d3c8af43bb9bfd372a76a6acf72a942bef7fbe76f42c11fea0da13d12",
+  "changelog": "جديد: ألوان خلفية زاهية ١٢ لون ولون خط من الإعدادات (في النسخة المدفوعة)، مع نفس التركيبات وحدود الأمان والتفعيل زي ما هي."
 }
