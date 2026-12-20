@@ -1,9 +1,9 @@
 {
   "app": "asnaa-alafatak",
-  "versionCode": 24,
-  "versionName": "3.7.1",
+  "versionCode": 25,
+  "versionName": "3.7.2",
   "apkFile": "asnaa-alafatak.apk",
   "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "apkSha256": "ba11d076bc67a7f5074869d8c8f22decad4f562f24b5f684017d88e4477f98a8",
-  "changelog": "إصلاح أيقونة البرنامج: الشكل الجاهز يغيّر أيقونة البرنامج الأصلي نفسه من غير اختصار إضافي، وصورتك تعمل اختصاراً واحداً بصورتك يتحدث في مكانه."
+  "apkSha256": "a5384b860c0f5e1de42af1e704360ea5a679e9f3ef5d1e8bfa85e9f6e10d0ff9",
+  "changelog": "إصلاح حلقة التحديث: رسالة النسخة الجديدة ما تظهرش تاني بعد التثبيت."
 }
