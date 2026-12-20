@@ -1,9 +1,9 @@
 {
   "app": "asnaa-alafatak",
-  "versionCode": 26,
-  "versionName": "3.7.3",
+  "versionCode": 27,
+  "versionName": "3.7.4",
   "apkFile": "asnaa-alafatak.apk",
   "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "apkSha256": "11b62381283701822a04a29267dc2330efc26994c74261127d03be2c4158fd41",
-  "changelog": "إصلاح أيقونة البرنامج: الشكل الجاهز يغيّر أيقونة البرنامج الأصلي نفسه على سطح المكتب من غير اختصار جنبه."
+  "apkSha256": "d7796892afbceb4995910125f5d4ce7c53469470240b5f4fc7b2703e4c7fcc85",
+  "changelog": "أيقونات جديدة من صور صاحب البرنامج كأشكال جاهزة تغيّر أيقونة البرنامج الأصلي نفسه، وشيل الأشكال المفردة القديمة."
 }
