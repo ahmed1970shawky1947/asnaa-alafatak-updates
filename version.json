@@ -1,1 +1,9 @@
-{"apkFile": "asnaa-alafatak.apk", "apkSha256": "555529d0b8ce65b735d78f980e66c59eb3e72ac4e9ab709455cf9410b94c9d13", "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk", "app": "asnaa-alafatak", "changelog": "إصلاح صور إدارة المزارع: كل كارت بصورة حيوانه — أبقار حلابة بقرة، عجول تسمين عجل، أغنام خروف، ماعز معزة، وبط ووز بط. وكارت «إدارة مزارع سمان — قريباً إن شاء الله» اتضاف لباقي المزارع الجاية (دواجن: فراخ وبط ووز وسمان وحمام، ونعام).", "versionCode": 35, "versionName": "3.7.12"}
+{
+  "app": "asnaa-alafatak",
+  "versionCode": 36,
+  "versionName": "3.7.13",
+  "apkFile": "asnaa-alafatak.apk",
+  "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
+  "apkSha256": "3ab613547da22348f39996e7aeaa2dd3b0913a0c67c6aeae03d063aeba192d7c",
+  "changelog": "جديد: إدارة مزارع الدواجن بجميع أنواعها (فراخ تسمين وبياض وبط ووز وسمان وحمام): أمراض وعلاجها وتحصينات مجاناً مع تنبيه البيض والإنتاج أول سطر، وجدول تحصينات بالتاريخ والتذكير ودراسة جدوى موسعة للدورة لأي عدد 🔒 للمفعّلين. وقسم «بورصة الدواجن» بأسعار كل الأنواع والكتاكيت والبيض من مصدرين، المشاهدة مجاناً والتحديث اليومي من النت 🔒 للمفعّلين. إدارة مزارع النعام قريباً إن شاء الله."
+}
