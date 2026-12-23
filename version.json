@@ -1,9 +1,9 @@
 {
   "app": "asnaa-alafatak",
-  "versionCode": 30,
-  "versionName": "3.7.7",
+  "versionCode": 31,
+  "versionName": "3.7.8",
   "apkFile": "asnaa-alafatak.apk",
   "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "apkSha256": "2c49ae086c877a9228ff305a7d7788da84d1bb4810b5fb1eb28a234bf8711c86",
-  "changelog": "إصلاح تحديث أسعار الخامات: النخالة وباقي الخامات بتتجاب من النت زي البرنامج القديم (dwajntoday وfilcatalog)، وأي سعر يتحرك أكتر من ٥٪ بيروح للمراجعة قبل التطبيق."
+  "apkSha256": "77b59413c734b2e21ae576dc40d6ce84b725d84ae7f408e45db6e14b4e395d98",
+  "changelog": "جديد: تركيبات النعام والأسماك اشتغلت، وقسم «إدارة المزارع» — المرحلة الأولى الماشية (أبقار وعجول تسمين وأغنام وماعز): أمراض وعلاجها وتحصينات ودراسة جدوى لأي عدد رؤوس. وإدارة مزارع الدواجن والبط والوز والحمام والنعام قريباً إن شاء الله."
 }
