@@ -1,9 +1,1 @@
-{
-  "app": "asnaa-alafatak",
-  "versionCode": 33,
-  "versionName": "3.7.10",
-  "apkFile": "asnaa-alafatak.apk",
-  "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "apkSha256": "fd6e66f59636ed465b60a7816d5be41e706ed3ee96fd227dab60e58af517b518",
-  "changelog": "جديد في إدارة المزارع: «جدول التحصينات والتذكير» 🔒 للمفعّلين — حط تاريخ البداية والبرنامج يعملك مواعيد التحصين بتواريخها ويذكّرك قبل كل ميعاد بإشعار على الموبايل وتنبيه جوه البرنامج، وتقدر تعدّل أي ميعاد وتعلّم على اللي اتعمل. الأمراض والتحصينات الإرشادية لسه مجاناً، ودراسة الجدوى للمفعّلين زي ما هي."
-}
+{"apkFile":"asnaa-alafatak.apk","apkSha256":"ba9c1111bed4f94095481c980f61cedd7234dffb44f6df2c3519fc93eda7f32c","apkUrl":"https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk","app":"asnaa-alafatak","changelog":"جديد في إدارة المزارع: تنبيه الحمل (العُشر) أول سطر في كل تحصين وعلاج، قبل أي تفاصيل — إيه الممنوع وإيه اللي يحتاج تأكيد البيطري في أول الحمل ووسطه وآخره، عشان محدش يضر حيوان عُشر. وفي جدول التحصينات تقدر تحط تاريخ الولادة المتوقع والبرنامج ينبّهك لو ميعاد وقع والحيوان عُشر في مرحلة خطرة.","versionCode":34,"versionName":"3.7.11"}
