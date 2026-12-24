@@ -1,9 +1,1 @@
-{
-  "app": "asnaa-alafatak",
-  "versionCode": 38,
-  "versionName": "3.7.15",
-  "apkFile": "asnaa-alafatak.apk",
-  "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
-  "apkSha256": "e190a2b28a97fa096a6ca4d0175eb227c462a828d95b500385824847e8547365",
-  "changelog": "إصلاح: زر «احسب التركيبة» في «تركيبة بضغطة» بقى بيحسب ويعرض التركيبة والبدائل لكل الحيوانات والمراحل، والتبديل بين الحيوانات بيحسب لوحده. لو خامة كانت مقفولة أو سعرها ناقص وكان ده مانع التركيبة، البرنامج بيصلّحه وبيقولك إيه اللي اتغير، ولو التركيبة مستحيلة فعلاً بيقولك أنهي عنصر أو حد هو المانع. والنسخ الاحتياطي على Drive بيحتفظ بآخر نسختين بس (الأخيرة واللي قبلها)."
-}
+{"apkFile":"asnaa-alafatak.apk","apkSha256":"4947ff509f8234ab622ff8088fdf5be57501d9e9c0a1ec3a3f608c90309d096d","apkUrl":"https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk","app":"asnaa-alafatak","changelog":"توضيح حساب القطيع: كل رقم بقى مكتوب جنبه هو للرأس الواحدة ولا للقطيع كله بعدد الرؤوس، وفي اليوم ولا في الفترة بعدد الأيام — للرأس في اليوم، وللقطيع كله في اليوم، وللرأس في الفترة، وللقطيع كله في الفترة بالطن والتكلفة. ونفس التوضيح في نص مشاركة الحساب وفي إجماليات دراسات الجدوى.","versionCode":39,"versionName":"3.7.16"}
