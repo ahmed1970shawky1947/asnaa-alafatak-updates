@@ -1,12 +1,12 @@
 {
     "apkFile": "mohandes-sales.apk",
-    "apkSha256": "f938f7ba8947fcb44fc13053b19ee8911d17dac568a4df1edbda02efc0037336",
+    "apkSha256": "a34c9f0798f7d405ce70c98d905caa70dd91c407c4cd2643e42cdda2c6df891a",
     "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/mohandes-sales.apk",
     "app": "mohandes-sales",
-    "versionCode": 37,
-    "versionName": "1.26",
+    "versionCode": 38,
+    "versionName": "1.27",
     "windowsFile": "mohandes-sales-windows-setup.exe",
-    "windowsSha256": "abbab73302646495980ea3ba7a7e5f913f64ce56bfd965ac28895bc50591f745",
-    "windowsUrl": "https://github.com/ahmed1970shawky1947/asnaa-alafatak-updates/releases/download/mohandes-sales-v1.26.0/mohandes-sales-windows-setup.exe",
-    "windowsVersion": "1.26.0"
+    "windowsSha256": "c867546018e293fdcaf419809b071bacee667fbc52dd0088596e22b076c7b861",
+    "windowsUrl": "https://github.com/ahmed1970shawky1947/asnaa-alafatak-updates/releases/download/mohandes-sales-v1.27.0/mohandes-sales-windows-setup.exe",
+    "windowsVersion": "1.27.0"
 }
