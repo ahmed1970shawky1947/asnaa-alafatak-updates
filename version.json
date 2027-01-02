@@ -1,12 +1,12 @@
 {
  "apkFile": "asnaa-alafatak.apk",
- "apkSha256": "6c6dec07e87c5d38bcc3ea9d0950c22a723d9db4c2baf35079a1c35c70663340",
+ "apkSha256": "0bbc9977a518703ced162825fc96f66c453fcacf7d1c1d7eac77cdcebcffe240",
  "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
  "app": "asnaa-alafatak",
- "changelog": "إصلاح التحديث التلقائي: لو التنزيل طول أو الشاشة قفلت، شاشة التثبيت هتفتح لما ترجع للبرنامج.",
- "versionCode": 51,
- "versionName": "3.7.28",
+ "changelog": "إصلاح: البرنامج كان بيطلب تحديث على نفس النسخة كل ما يفتح.",
+ "versionCode": 52,
+ "versionName": "3.7.29",
  "windowsFile": "asnaa-alafatak-windows-setup.exe",
- "windowsSha256": "8955a11c569e0a35057604609202c184f4a0300632c2484e09a73fada24a93e9",
- "windowsUrl": "https://github.com/ahmed1970shawky1947/asnaa-alafatak-updates/releases/download/asnaa-alafatak-v3.7.28/asnaa-alafatak-windows-setup.exe"
+ "windowsSha256": "081e061707e3a5a9913ac6ba04f1d239d7e0d779ee75d0977ce4d0d14e3a8ede",
+ "windowsUrl": "https://github.com/ahmed1970shawky1947/asnaa-alafatak-updates/releases/download/asnaa-alafatak-v3.7.29/asnaa-alafatak-windows-setup.exe"
 }
