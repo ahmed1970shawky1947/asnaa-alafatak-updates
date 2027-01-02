@@ -1,9 +1,12 @@
 {
  "apkFile": "asnaa-alafatak.apk",
- "apkSha256": "a121024ba6821c1b275add588b1140ab555a9295c0dc5c981431e4aee0517dd1",
+ "apkSha256": "933ab3e938c27c1e164254fcc8130cf295528344f0cfe84db6f6da22f448eace",
  "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
  "app": "asnaa-alafatak",
- "changelog": "تركيبة بضغطة: التركيبة الأساسية بس مجاناً، والتركيبات البديلة (٢ و٣...) بقت للمفعّلين 🔒 والدوسة عليها تفتح التفعيل.",
- "versionCode": 48,
- "versionName": "3.7.25"
+ "changelog": "جديد: فترة تجريبية مجانية ٣٠ يوم من أول فتح للنسخة دي، وبعدها البرنامج يقف لحد التفعيل وبياناتك محفوظة زي ما هي. في التجربة التركيبة الأساسية وإنشاء نسخة احتياطية على جهازك أو Drive بتاعك مفتوحين، والاسترجاع والمزامنة التلقائية وباقي الميزات المدفوعة للمفعّلين 🔒. نسخة الويندوز اتحدثت لنفس النسخة بكل الميزات.",
+ "versionCode": 49,
+ "versionName": "3.7.26",
+ "windowsFile": "asnaa-alafatak-windows-setup.exe",
+ "windowsSha256": "a7383588de9b82067ecb7fe72021d3c429ba1492b86311099f99d43b3e60156b",
+ "windowsUrl": "https://github.com/ahmed1970shawky1947/asnaa-alafatak-updates/releases/download/asnaa-alafatak-v3.7.26/asnaa-alafatak-windows-setup.exe"
 }
