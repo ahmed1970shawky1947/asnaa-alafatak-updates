@@ -1,12 +1,12 @@
 {
  "apkFile": "asnaa-alafatak.apk",
- "apkSha256": "fb0fa946b04074ac8b65fca88bbf72bd343c652f3dfad965152c8f9dd1ac4666",
+ "apkSha256": "6c6dec07e87c5d38bcc3ea9d0950c22a723d9db4c2baf35079a1c35c70663340",
  "apkUrl": "https://raw.githubusercontent.com/ahmed1970shawky1947/asnaa-alafatak-updates/main/asnaa-alafatak.apk",
  "app": "asnaa-alafatak",
- "changelog": "جديد: الشهر التجريبي والمفتوح والمقفول بقوا مكتوبين بوضوح فوق في «عن التطبيق»، وبند «ميزات البرنامج» في القائمة الجانبية بيشرح كل ميزة وإيه المفتوح في التجربة وإيه المقفول لحد التفعيل 🔒.",
- "versionCode": 50,
- "versionName": "3.7.27",
+ "changelog": "إصلاح التحديث التلقائي: لو التنزيل طول أو الشاشة قفلت، شاشة التثبيت هتفتح لما ترجع للبرنامج.",
+ "versionCode": 51,
+ "versionName": "3.7.28",
  "windowsFile": "asnaa-alafatak-windows-setup.exe",
- "windowsSha256": "d27898f862d257e6ffc00431fb43311fc085532a8958ca38837da5c107cfa68d",
- "windowsUrl": "https://github.com/ahmed1970shawky1947/asnaa-alafatak-updates/releases/download/asnaa-alafatak-v3.7.27/asnaa-alafatak-windows-setup.exe"
+ "windowsSha256": "8955a11c569e0a35057604609202c184f4a0300632c2484e09a73fada24a93e9",
+ "windowsUrl": "https://github.com/ahmed1970shawky1947/asnaa-alafatak-updates/releases/download/asnaa-alafatak-v3.7.28/asnaa-alafatak-windows-setup.exe"
 }
